@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Md Sakhoyat Hossain Siam — Computer Science & Cybersecurity</title>
+<meta name="description" content="Final-year Computer Science student focused on cybersecurity and Python. Selected projects, writing, and ways to get in touch." />
+
+<!-- ============================================================= -->
+<!--  EDIT YOUR CONTENT IN script.js  (CONFIG / PROJECTS / POSTS)   -->
+<!--  STYLES LIVE IN styles.css                                     -->
+<!-- ============================================================= -->
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Styles -->
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============================ NAV ============================ -->
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a href="#top" class="brand" id="brand"><span class="dot">❯</span> siam<span class="caret">_</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about" class="link">about</a>
+      <a href="#work" class="link">work</a>
+      <a href="#writing" class="link">writing</a>
+      <a href="#contact" class="link">contact</a>
+      <div class="nav-socials">
+        <a class="icon-btn" id="navGithub" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.7.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 5 18 5.3 18 5.3c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
+        </a>
+        <a class="icon-btn" id="navLinkedin" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8 19H5V8h3v11zM6.5 6.7a1.8 1.8 0 1 1 0-3.5 1.8 1.8 0 0 1 0 3.5zM19 19h-3v-5.6c0-1.4-.5-2.3-1.7-2.3-.9 0-1.5.6-1.7 1.2-.1.2-.1.5-.1.8V19h-3V8h3v1.3c.4-.7 1.2-1.6 2.9-1.6 2.1 0 3.6 1.4 3.6 4.3V19z"/></svg>
+        </a>
+      </div>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============================ HERO =========================== -->
+<section class="hero" id="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <div class="hero-status reveal"><span class="pulse"></span> open to internships & graduate roles</div>
+      <h1 class="reveal d1">Md Sakhoyat<br><span class="amber">Hossain Siam</span></h1>
+      <p class="tagline reveal d2"><span id="typed"></span><span class="cursor">▋</span></p>
+      <p class="intro reveal d3">Final-year <strong>Computer Science</strong> student in Copenhagen, building toward a career in <strong>cybersecurity</strong>. I learn by building small Python projects, breaking into machines on TryHackMe, and obsessing over how systems actually work underneath.</p>
+      <div class="cta-row reveal d4">
+        <a href="#work" class="btn btn-primary">view selected work
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-ghost">get in touch</a>
+      </div>
+    </div>
+
+    <aside class="spec reveal d3" aria-label="Profile summary">
+      <div class="spec-head"><span>// profile.json</span><span class="live">● live</span></div>
+      <div class="spec-row"><span class="k">location</span><span class="v" id="specLocation"></span></div>
+      <div class="spec-row"><span class="k">focus</span><span class="v">Cybersecurity</span></div>
+      <div class="spec-row"><span class="k">stack</span><span class="v">Python · SQL · APIs</span></div>
+      <div class="spec-row"><span class="k">study</span><span class="v" id="specStudy"></span></div>
+      <div class="spec-row"><span class="k">status</span><span class="v">Final year · BSc CS</span></div>
+      <div class="spec-row"><span class="k">learning</span><span class="v">SOC fundamentals · TryHackMe</span></div>
+    </aside>
+  </div>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<!-- =========================== ABOUT =========================== -->
+<section id="about">
+  <div class="wrap about-grid">
+    <div>
+      <span class="eyebrow reveal">intro</span>
+      <h2 class="section-title reveal d1">A student who'd rather build the thing than just read about it.</h2>
+    </div>
+    <div class="about-body reveal d2">
+      <p>I'm <strong>Siam</strong> — finishing my BSc in Computer Science and pointing everything I learn toward security. My day-to-day looks like writing Python, poking at vulnerabilities, and turning small ideas into things that actually run.</p>
+      <p>I came to code with a simple habit: <strong>test it immediately</strong>. Theory sticks better once I've watched it break. That mindset took me from a calculator script to AI agents, automation tools, and a full e-commerce build and into the security side, where curiosity is basically the job.</p>
+      <p>I care about work that's <strong>clear, honest, and useful</strong>. If you're hiring for cybersecurity or backend work, I'd love to show you what I'm building next.</p>
+      <div class="chips">
+        <span class="chip">Python</span>
+        <span class="chip">Cybersecurity</span>
+        <span class="chip">TryHackMe</span>
+        <span class="chip">Linux</span>
+        <span class="chip">SQL</span>
+        <span class="chip">APIs</span>
+        <span class="chip">AI / LLMs</span>
+        <span class="chip">Automation</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<!-- ========================= PROJECTS ========================== -->
+<section id="work">
+  <div class="wrap">
+    <span class="eyebrow reveal">selected work</span>
+    <h2 class="section-title reveal d1">Things I've built while learning.</h2>
+    <p class="section-lead reveal d2">A mix of Python, automation, security practice, and full-stack experiments. Each one taught me something I couldn't get from a tutorial alone.</p>
+    <div class="projects-grid" id="projectsGrid"><!-- rendered from PROJECTS array in script.js --></div>
+  </div>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<!-- =========================== BLOG ============================ -->
+<section id="writing">
+  <div class="wrap">
+    <span class="eyebrow reveal">writing</span>
+    <h2 class="section-title reveal d1">Notes from the journey.</h2>
+    <p class="section-lead reveal d2">Short pieces on what I'm learning in security, Python, and the road from student to professional.</p>
+    <div class="posts reveal d2" id="postsList"><!-- rendered from POSTS array in script.js --></div>
+  </div>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<!-- ========================== CONTACT ========================== -->
+<section id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <span class="eyebrow reveal">get in touch</span>
+      <h2 class="section-title reveal d1">Let's build something — or just talk shop.</h2>
+      <p class="section-lead reveal d2">Hiring, collaborating, or curious about a project? Drop me a line. I read everything and reply fast.</p>
+      <div class="contact-direct reveal d2">
+        <a id="cEmail" href="#">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+          <span class="meta"><span class="lbl">email</span><span id="cEmailText"></span></span>
+        </a>
+        <a id="cGithub" target="_blank" rel="noopener" href="#">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.7.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 5 18 5.3 18 5.3c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg></span>
+          <span class="meta"><span class="lbl">github</span><span id="cGithubText"></span></span>
+        </a>
+        <a id="cLinkedin" target="_blank" rel="noopener" href="#">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8 19H5V8h3v11zM6.5 6.7a1.8 1.8 0 1 1 0-3.5 1.8 1.8 0 0 1 0 3.5zM19 19h-3v-5.6c0-1.4-.5-2.3-1.7-2.3-.9 0-1.5.6-1.7 1.2-.1.2-.1.5-.1.8V19h-3V8h3v1.3c.4-.7 1.2-1.6 2.9-1.6 2.1 0 3.6 1.4 3.6 4.3V19z"/></svg></span>
+          <span class="meta"><span class="lbl">linkedin</span><span id="cLinkedinText"></span></span>
+        </a>
+      </div>
+    </div>
+
+    <form class="contact-form reveal d2" id="contactForm" novalidate>
+      <div class="form-status" id="formStatus"></div>
+      <div class="field">
+        <label for="cf-name">name</label>
+        <input type="text" id="cf-name" name="name" placeholder="Your name" autocomplete="name" />
+        <span class="err" id="err-name">Please enter your name.</span>
+      </div>
+      <div class="field">
+        <label for="cf-email">email</label>
+        <input type="email" id="cf-email" name="email" placeholder="you@example.com" autocomplete="email" />
+        <span class="err" id="err-email">Please enter a valid email.</span>
+      </div>
+      <div class="field">
+        <label for="cf-message">message</label>
+        <textarea id="cf-message" name="message" rows="5" placeholder="What's on your mind?"></textarea>
+        <span class="err" id="err-message">Please write a short message.</span>
+      </div>
+      <button type="submit" class="btn btn-primary" id="cf-submit" style="justify-content:center">
+        send message
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+      </button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ========================== FOOTER =========================== -->
+<footer>
+  <div class="wrap foot-inner">
+    <div>
+      <div class="foot-brand">Md Sakhoyat Hossain Siam</div>
+      <div class="foot-meta" id="footMeta"></div>
+    </div>
+    <div class="foot-socials">
+      <a class="icon-btn" id="footGithub" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.7.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 5 18 5.3 18 5.3c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg></a>
+      <a class="icon-btn" id="footLinkedin" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8 19H5V8h3v11zM6.5 6.7a1.8 1.8 0 1 1 0-3.5 1.8 1.8 0 0 1 0 3.5zM19 19h-3v-5.6c0-1.4-.5-2.3-1.7-2.3-.9 0-1.5.6-1.7 1.2-.1.2-.1.5-.1.8V19h-3V8h3v1.3c.4-.7 1.2-1.6 2.9-1.6 2.1 0 3.6 1.4 3.6 4.3V19z"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<!-- Logic + your editable content -->
+<script src="script.js"></script>
+</body>
+</html>
